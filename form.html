@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>The Starbuzz Bean Machine</title>
+    <link type="text/css" rel="stylesheet" href="../../chapter12/starbuzz/starbuzz.css">
+    <link type="text/css" rel="stylesheet" href="styledform.css">
+  </head>
+  <body>
+
+    <h1>The Starbuzz Bean Machine</h1>
+    <h2>Fill out the form below and click submit to order</h2>
+    <form action="http://starbuzzcoffee.com/processorder.php" method="GET">
+      <div class="tableRow">
+        <p>Choose your beans</p>
+        <p>
+          <select name="beans">
+            <option value="House Blend">House Blend</option>
+            <option value="Bolivia">Shade Grown Bolivia Supremo</option>
+            <option value="Guatemala">Organic Guatemala</option>
+            <option value="Kenya">Kenya</option>
+          </select>
+        </p>
+      </div>
+         
+      <div class="tableRow">
+        <p>Type:</p>
+        <p>
+          <input type="radio" name="beantype" value="whole">Coffee beans<br>
+          <input type="radio" name="beantype" value="ground" checked>Ground coffee<br>
+       </p>
+      </div>
+      
+      <div class="tableRow">
+        <p>Number of bags</p>
+        <p><input type="number" name="bags" min="1" max="10"></p>
+      </div>
+      
+      <div class="tableRow">
+        <p>Deliver by the specified date:</p>
+        <p> <input type="date" name="data"> </p>
+      </div>
+      
+      <div class="tableRow"> 
+        <p>Extras services:</p>
+        <p>
+          <input type="checkbox" name="extras[]" value="gift wrapping"> Gift wrapping <br>
+          <input type="checkbox" name="extras[]" value="catalog" checked> Delivery of the catalog together with the order <br> 
+        </p>
+      </div>
+      
+      <div class="tableRow"> 
+        <p class="heading">Ship to:</p>
+        <p></p>
+      </div>
+      
+      <div class="tableRow">
+        <p>Name:</p>
+        <p><input type="text" name="name"></p> 
+      </div>
+
+      <div class="tableRow">
+        <p>Address:</p>
+        <p><input type="text" name="address"></p>
+      </div>
+
+      <div class="tableRow">
+        <p> City</p>
+        <p><input type="text" name="city"></p>
+      </div>
+
+      <div class="tableRow">
+        <p>State:</p>
+        <p><input type="text" name="state"></p>
+      </div>
+         
+      <div class="tableRow"> 
+        <p>Zip code:</p>
+        <p><input type="text" name="zip"></p>
+      </div>  
+      
+      <div class="tableRow">
+        <p>Phone:</p>
+        <p><input type="tel" name="phone"></p>
+      </div>
+        
+      <div class="tableRow">
+        <p>Customer comments:</p>
+        <p><textarea name="comments"></textarea></p>
+      </div>
+      
+      <div class="tableRow">
+        <p></p>
+        <p><input type="submit" value="Order now"></p>
+      </div>
+    </form>
+  </body>
+</html>
+
