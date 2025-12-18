@@ -1,0 +1,93 @@
+body {
+       background-color: rgb(5, 1, 1);
+       margin:            0;
+       height:            100%;
+       font-size:         medium;
+       font-family:       Georgia, Times New Roman, Times, serif;      
+}
+
+section {
+       background-color: white;
+       margin:           50px;
+       padding:          20px;
+       border-radius:    10px;
+}
+       
+header {
+	background-color: blue;
+       margin:           10px;
+       height:           220px;
+       border-radius:    10px;
+}
+
+header h1 {
+       padding-top:      100px; 
+       padding-left:     15px;
+       font-size:        250%;
+}
+
+nav {
+       background-color: blue;
+       margin:           10px 10px 0px 10px;
+       padding-left:     10px;
+       border-radius:    10px;
+}
+
+nav ul { 
+       margin:           0px;     
+       list-style-type:  none;
+       padding:          5px 0px 5px 0px;
+}
+
+nav ul li {
+       display:          inline;
+       padding:          5px 10px 5px 10px;
+}
+
+nav ul li a:link, ul li a:visited {
+       color:            black;
+       border-bottom:    none;
+       font-weight:      bold;
+     }
+
+nav ul li.selected {
+       background-color:   rgb(115, 115, 229);
+}
+
+#info {
+       margin:           15px;
+}
+
+#galerry {
+       text-align:       center;
+}
+
+#tableContainer {
+       margin:           0 auto;
+       display:          table;
+       border-spacing:   10px;
+}
+
+#tableContact {
+       margin:           0 auto;
+       display:          table;
+       border-spacing:   50px;
+}
+
+#contact {
+       display:          table-cell;
+       margin:           15px;
+}
+
+#visit {
+       display:          table-cell;
+       margin:           15px;
+}
+
+footer {
+       background-color: blue;
+       text-align:       center;
+       padding:          5px;
+       margin:           0px 10px 10px 10px;
+       border-radius:    10px;
+}

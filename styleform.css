@@ -1,0 +1,16 @@
+form {
+	padding: 10px;
+	border: thin dotted #0d010f;
+	background-color: #e7e3ec;
+}
+
+label {
+	text-align: left;
+}
+div.tableRow {
+	display: table-row;
+}
+
+div.tableRow p {
+	display: table-cell;
+}

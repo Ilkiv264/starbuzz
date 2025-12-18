@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>The Louvre Museum</title>
+    <link rel="stylesheet" type="text/css" href="../style.css">
+    <link rel="stylesheet" type="text/css" href="../styleform.css">
+  </head>
+
+  <body>
+    <section>
+      <header>
+        <h1>The Louvre Museum</h1>
+      </header>
+
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="galerry.html">Gallery</a></li>
+          <li class="selected"><a href="contacts.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div id="tableContact">
+
+        <div id="contact">
+         <h2>Contact Information</h1>
+         <p><strong>Museum:</strong> The Louvre Museum</p>
+         <p><strong>Address:</strong> Rue de Rivoli, 75001 Paris, France</p>
+         <p><strong>Phone:</strong> +33 1 40 20 50 50</p>
+         <p><strong>Email:</strong> info@louvre-museum.example</p>
+       </div> 
+
+       <div id="visit">
+         <h2>Visit the Museum</h2>
+         <p>
+          If you would like to visit our museum, please fill out the form below.
+         </p>
+          <form action="">
+
+            <div class="tableRow">
+             <p><label for="name">Name:</label></p>
+             <p><input type="text" id="name" name="name" placeholder="John"></p> 
+            </div>
+
+            <div class="tableRow">
+              <p><label for="visitDate">Visit date:</label></p>
+              <p> <input type="date" name="data"></p>
+            </div>
+
+            <div class="tableRow">
+              <p><label for="Age">Age:</label></p>
+              <p>
+              <input type="radio" name="age" value="under">Under 14<br>
+              <input type="radio" name="age" value="over" checked>Over 14<br>
+              </p>
+            </div>
+
+            <div class="tableRow">
+              <p><input type="submit" value="Submit"></p>
+            </div>
+
+          </form>
+       </div> <!--visit-->
+
+      </div> <!--tableContact-->   
+            
+      <footer>
+        <p>CONTACT INFORMATIONS</p>
+      </footer>
+
+    </section>
+  </body>
+  
+</html>
